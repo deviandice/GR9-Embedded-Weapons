@@ -1,2 +1,2 @@
-aircraft.livery.init("Aircraft/Harrier-GR9/Models/Liveries");
+aircraft.livery.init("Aircraft/GR9-Embedded-Weapons/Models/Liveries");
 

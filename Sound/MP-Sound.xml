@@ -7,7 +7,7 @@
 	<engine>
 			<name>engine-start-outside</name>
 			<mode>once</mode>
-			<path>Aircraft/Harrier-GR9/Sound/harrier-startup.wav</path>
+			<path>Aircraft/GR9-Embedded-Weapons/Sound/harrier-startup.wav</path>
 			<condition>
                 <and>
                 <less-than>
@@ -45,7 +45,7 @@
         <engine>
             <name>Engine Exhaust</name>
             <mode>looped</mode>
-            <path>Aircraft/Harrier-GR9/Sound/Whine.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Whine.wav</path>
             <condition>
                 <property>/engines/engine/running</property>
                 <not>
@@ -119,7 +119,7 @@
 		
 		<engine>
       <name>engine</name>
-      <path>Aircraft/Harrier-GR9/Sound/jet-blast.wav</path>
+      <path>Aircraft/GR9-Embedded-Weapons/Sound/jet-blast.wav</path>
       <mode>looped</mode>
       <condition>
         <property>engines/engine[0]/running</property>
@@ -156,7 +156,7 @@
         <flyby>
             <name>fly-by</name>
             <mode>once</mode>
-            <path>Aircraft/Harrier-GR9/Sound/Fly-By.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Fly-By.wav</path>
             <condition>
                 <and>
                     <greater-than>

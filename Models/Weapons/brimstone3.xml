@@ -10,7 +10,7 @@
   
   <model>
 		<name>brimstone-13</name>
-		<path>Aircraft/FGUK-weapons/Air-Ground/brimstone/brimstone.xml</path>
+		<path>Aircraft/GR9-Embedded-Weapons/FGUK-Weapons/Air-Ground/brimstone/brimstone.xml</path>
 		<offsets>
 			<x-m>0</x-m>
 			<y-m>0</y-m>
@@ -22,7 +22,7 @@
 	
 	<model>
 		<name>brimstone-23</name>
-		<path>Aircraft/FGUK-weapons/Air-Ground/brimstone/brimstone.xml</path>
+		<path>Aircraft/GR9-Embedded-Weapons/FGUK-Weapons/Air-Ground/brimstone/brimstone.xml</path>
 		<offsets>
 			<x-m>0</x-m>
 			<y-m>0.2</y-m>
@@ -33,7 +33,7 @@
 	
 	<model>
 		<name>brimstone-33</name>
-		<path>Aircraft/FGUK-weapons/Air-Ground/brimstone/brimstone.xml</path>
+		<path>Aircraft/GR9-Embedded-Weapons/FGUK-Weapons/Air-Ground/brimstone/brimstone.xml</path>
 		<offsets>
 			<x-m>0</x-m>
 			<y-m>-0.2</y-m>

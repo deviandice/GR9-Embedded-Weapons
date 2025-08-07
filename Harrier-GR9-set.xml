@@ -17,23 +17,23 @@
             <model type="int">4</model>
         </rating>
         <flight-model>yasim</flight-model>
-        <aero>Harrier-GR9-yasim</aero>
+        <aero>GR9-Embedded-Weapons-yasim</aero>
         <fuel-fraction>1.0</fuel-fraction>
 
         <startup>
-            <splash-texture>Aircraft/Harrier-GR9/Splash.png</splash-texture>
+            <splash-texture>Aircraft/GR9-Embedded-Weapons/Splash.png</splash-texture>
         </startup>
 
         <!-- Sounds -->
 
         <sound>
-            <path>Aircraft/Harrier-GR9/Sound/Sound.xml</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Sound.xml</path>
         </sound>
 
         <!-- HUD -->
 
         <hud>
-            <path n="1">Aircraft/Harrier-GR9/Hud/HUD.xml</path>
+            <path n="1">Aircraft/GR9-Embedded-Weapons/Hud/HUD.xml</path>
             <visibility n="1">true</visibility>
             <palette>
                 <color n="0">
@@ -66,19 +66,19 @@
         <!-- Models -->
 
         <model>
-            <path>Aircraft/Harrier-GR9/Models/Harrier-GR9.xml</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Models/GR9-Embedded-Weapons.xml</path>
         </model>
 
         <submodels>
             <serviceable type="bool">true</serviceable>
-            <path>Aircraft/Harrier-GR9/Models/Loads.xml</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Models/Loads.xml</path>
         </submodels>
 
         <!-- Systems -->
 
         <systems>
             <autopilot>
-                <path>Aircraft/Harrier-GR9/Systems/Autopilot.xml</path>
+                <path>Aircraft/GR9-Embedded-Weapons/Systems/Autopilot.xml</path>
             </autopilot>
             <electrical>
                 <path>Aircraft/Generic/generic-electrical.xml</path>
@@ -1030,13 +1030,13 @@
 
 <nasal>
     <harrier>
-        <file>Aircraft/Harrier-GR9/Nasal/weapons.nas</file>
-        <file>Aircraft/Harrier-GR9/Nasal/liveries.nas</file>
-        <file>Aircraft/Harrier-GR9/Nasal/fuelhose.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/weapons.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/liveries.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/fuelhose.nas</file>
     </harrier>
 
     <lights>
-        <file>Aircraft/Harrier-GR9/Nasal/Lights.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/Lights.nas</file>
     </lights>
 
     <aar> 
@@ -1044,23 +1044,23 @@
     </aar>
 
     <controls> 
-        <file>Aircraft/Harrier-GR9/Nasal/controls.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/controls.nas</file>
     </controls>
 
     <canopy>
-        <file>Aircraft/Harrier-GR9/Nasal/canopy.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/canopy.nas</file>
     </canopy>
 
     <enav>
-        <file>Aircraft/Harrier-GR9/Nasal/enav.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/enav.nas</file>
     </enav>
 
     <radar>
-        <file>Aircraft/Harrier-GR9/Nasal/radar.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/radar.nas</file>
     </radar>
 
     <hud>
-        <file>Aircraft/Harrier-GR9/Nasal/hud.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/hud.nas</file>
     </hud>
 
     <effects>
@@ -1068,15 +1068,15 @@
     </effects>
 
     <low>
-        <file>Aircraft/Harrier-GR9/Nasal/low.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/low.nas</file>
     </low>
 	
 	<fuel>
-        <file>Aircraft/Harrier-GR9/Nasal/fuel.nas</file>
+        <file>Aircraft/GR9-Embedded-Weapons/Nasal/fuel.nas</file>
    </fuel>
    
    <engines>
-	    <file>Aircraft/Harrier-GR9/Nasal/generic-yasim-engine.nas</file>
+	    <file>Aircraft/GR9-Embedded-Weapons/Nasal/generic-yasim-engine.nas</file>
 			<script>
 				var engine1 = engines.Jet.new(0, 0, 0.01, 5.21, 3, 5, 1, 6);
 				setlistener("sim/signals/fdm-initialized", func
@@ -1086,7 +1086,7 @@
 			</script>
 	</engines>
 	<load>
-      <file>Aircraft/Harrier-GR9/Nasal/ext_stores.nas</file>
+      <file>Aircraft/GR9-Embedded-Weapons/Nasal/ext_stores.nas</file>
     </load>
 </nasal>
 

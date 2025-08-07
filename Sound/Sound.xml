@@ -6,7 +6,7 @@
         <radarLocking>
             <name>boreSight</name>
             <mode>looped</mode>
-            <path>Aircraft/Harrier-GR9/Sound/Lock.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Lock.wav</path>
             <condition>
                 <or>
                     <equals>
@@ -28,7 +28,7 @@
 			<engine>
 			<name>engine-start-inside</name>
 			<mode>once</mode>
-			<path>Aircraft/Harrier-GR9/Sound/turbine_start_in.wav</path>
+			<path>Aircraft/GR9-Embedded-Weapons/Sound/turbine_start_in.wav</path>
 			<condition>
 				<and>
 					<property>controls/engines/engine[0]/starter</property>
@@ -54,7 +54,7 @@
 		<engine>
 			<name>engine-start-outside</name>
 			<mode>once</mode>
-			<path>Aircraft/Harrier-GR9/Sound/harrier-startup.wav</path>
+			<path>Aircraft/GR9-Embedded-Weapons/Sound/harrier-startup.wav</path>
 			<condition>
                 <and>
                 <less-than>
@@ -103,7 +103,7 @@
 
         <engine>
             <name>whine</name>
-            <path>Aircraft/Harrier-GR9/Sound/Whine.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Whine.wav</path>
             <mode>looped</mode>
             <property>engines/engine/running</property>
             <pitch>
@@ -120,7 +120,7 @@
 		
 		 <engine>
       <name>engine</name>
-      <path>Aircraft/Harrier-GR9/Sound/jet-blast.wav</path>
+      <path>Aircraft/GR9-Embedded-Weapons/Sound/jet-blast.wav</path>
       <mode>looped</mode>
       <condition>
         <property>engines/engine[0]/running</property>
@@ -343,7 +343,7 @@
         <guns> 
             <name>gunfire</name>
             <mode>looped</mode>
-            <path>Aircraft/Harrier-GR9/Sound/Guns.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Guns.wav</path>
             <condition> 
                 <property>controls/armament/trigger</property>
             </condition>
@@ -354,7 +354,7 @@
 
         <voice>
             <name>Geforce-breath-vox</name>
-            <path>Aircraft/Harrier-GR9/Sound/Geforce.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Geforce.wav</path>
             <condition>
                 <greater-than>
                     <property>/accelerations/pilot/z-accel-fps_sec</property>
@@ -368,7 +368,7 @@
 
         <voice>
             <name>Geforce-vox</name>
-            <path>Aircraft/Harrier-GR9/Sound/GeForce1.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/GeForce1.wav</path>
             <condition>
                 <less-than>
                     <property>/accelerations/pilot/z-accel-fps_sec</property>
@@ -383,7 +383,7 @@
         <flyby>
             <name>fly-by</name>
             <mode>once</mode>
-            <path>Aircraft/Harrier-GR9/Sound/Fly-By.wav</path>
+            <path>Aircraft/GR9-Embedded-Weapons/Sound/Fly-By.wav</path>
             <condition>
                 <and>
                     <greater-than>

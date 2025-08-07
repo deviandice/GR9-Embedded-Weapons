@@ -1,0 +1,3 @@
+[submodule "FGUK-weapons"]
+	path = FGUK-weapons
+	url = https://github.com/FGMEMBERS/FGUK-weapons.git

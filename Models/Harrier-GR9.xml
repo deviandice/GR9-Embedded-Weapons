@@ -5,11 +5,11 @@
     <path>Harrier-GR9.ac</path>
 
 	 <!-- MP sound call -->
-  <sound><path>Aircraft/Harrier-GR9/Sound/mp-sound.xml</path></sound>
+  <sound><path>Aircraft/GR9-Embedded-Weapons/Sound/mp-sound.xml</path></sound>
 
     <model>
         <usage>interior</usage>
-        <path>Aircraft/Harrier-GR9/Models/Interior/Panel.xml</path>
+        <path>Aircraft/GR9-Embedded-Weapons/Models/Interior/Panel.xml</path>
 		<offsets>
 			<x-m>0.0</x-m>
 			<y-m>0</y-m>
@@ -21,20 +21,20 @@
     <!-- Payload -->
 
     <model>
-        <path>Aircraft/Harrier-GR9/Models/Loads.xml</path>
+        <path>Aircraft/GR9-Embedded-Weapons/Models/Loads.xml</path>
     </model>
 
     <!-- Effects
 
     <model>
-        <path>Aircraft/Harrier-GR9/Models/Effects.xml</path>
+        <path>Aircraft/GR9-Embedded-Weapons/Models/Effects.xml</path>
     </model>
  -->
     <!-- Pilot -->
 
     <model>
         <object-name>Pilot</object-name>
-        <path>Aircraft/Harrier-GR9/Models/HDpilot1/pilot.xml</path>
+        <path>Aircraft/GR9-Embedded-Weapons/Models/HDpilot1/pilot.xml</path>
         <offsets>
             <x-m>3.2</x-m>
             <y-m>0.0000</y-m>
@@ -99,7 +99,7 @@
 	 inlet.alias(float_9)-->
 
 
-            var livery_update = aircraft.livery_update.new("Aircraft/Harrier-GR9/Models/Liveries");
+            var livery_update = aircraft.livery_update.new("Aircraft/GR9-Embedded-Weapons/Models/Liveries");
 
             var root = cmdarg();
             var rootindex = root.getIndex();
@@ -432,7 +432,7 @@
     <!-- Lights -->
 
     <model>
-        <path>Aircraft/Harrier-GR9/Models/Lights/LightPack.xml</path>
+        <path>Aircraft/GR9-Embedded-Weapons/Models/Lights/LightPack.xml</path>
     </model>
 
 
